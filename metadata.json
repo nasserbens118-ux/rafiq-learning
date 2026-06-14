@@ -1,0 +1,6 @@
+{
+  "name": "Rafiq Learning",
+  "description": "منصة تعليمية ذكية للتعلّم التكيفي والتحليل التربوي (Rafiq Learning - القرار الوزاري 1275)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

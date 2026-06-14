@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Recurse \"C:\\\\Users\\\\Lina_Computer\\\\Desktop\\\\RAfil learning\\\\backend\\\\src\")",
+      "Bash(Select-Object FullName)",
+      "Bash(node -e ' *)",
+      "Bash(npm install *)",
+      "Bash(timeout 5 node src/index.js)",
+      "Bash(timeout 4 node src/index.js)",
+      "Bash(.\\\\gradlew.bat compileDebugKotlin)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(./gradlew --version)",
+      "PowerShell(java -version 2>&1)",
+      "PowerShell($env:ANDROID_HOME)",
+      "PowerShell($env:ANDROID_SDK_ROOT)",
+      "PowerShell(Test-Path \"$env:USERPROFILE\\\\.android\\\\debug.keystore\")",
+      "mcp__Claude_in_Chrome__tabs_context_mcp"
+    ]
+  }
+}

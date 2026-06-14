@@ -1,0 +1,25 @@
+# Build outputs
+app/build/
+.gradle/
+build/
+
+# Local config
+local.properties
+*.jks
+my-upload-key.jks
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Node
+node_modules/
+backend/node_modules/
+
+# Secrets
+.env
+*.env.local
+
+# Gradle cache
+**/.gradle/
